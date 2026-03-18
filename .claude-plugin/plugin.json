@@ -1,0 +1,11 @@
+{
+  "name": "arsyn",
+  "description": "Core skills library for coding agents: TDD, debugging, collaboration patterns, integrity guardrails, and proven techniques",
+  "version": "1.0.0",
+  "author": {
+    "name": "Renatho Azevedo",
+    "email": "renatho@adaptive.com.br"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "tdd", "debugging", "collaboration", "best-practices", "workflows", "integrity"]
+}
