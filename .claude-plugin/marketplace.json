@@ -1,0 +1,14 @@
+{
+  "name": "renathoaz",
+  "owner": {
+    "name": "Renatho Azevedo"
+  },
+  "plugins": [
+    {
+      "name": "arsyn",
+      "version": "2.0.0",
+      "source": "./",
+      "description": "Composable skills library for coding agents: structured ideation, test-driven development, systematic debugging, parallel orchestration, integrity guardrails, and proven development workflows"
+    }
+  ]
+}

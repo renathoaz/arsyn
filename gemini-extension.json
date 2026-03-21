@@ -1,6 +1,6 @@
 {
   "name": "arsyn",
-  "description": "Core skills library: TDD, debugging, collaboration patterns, integrity guardrails, and proven techniques",
-  "version": "1.0.0",
+  "description": "Composable skills library for coding agents: structured ideation, TDD, debugging, orchestration, integrity guardrails, and development workflows",
+  "version": "2.0.0",
   "contextFileName": "GEMINI.md"
 }

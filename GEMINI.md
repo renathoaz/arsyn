@@ -1,2 +1,2 @@
-@./skills/using-arsyn/SKILL.md
-@./skills/using-arsyn/references/gemini-tools.md
+@./skills/bootstrapping/SKILL.md
+@./skills/bootstrapping/references/gemini-tools.md

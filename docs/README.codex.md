@@ -24,7 +24,7 @@ Guide for using Arsyn with OpenAI Codex via native skill discovery.
 
 3. Restart Codex.
 
-4. **For subagent skills** (optional): Skills like `dispatching-parallel-agents` and `subagent-driven-development` require Codex's multi-agent feature. Add to your Codex config:
+4. **For subagent skills** (optional): Skills like `parallelizing` and `orchestrating` require Codex's multi-agent feature. Add to your Codex config:
    ```toml
    [features]
    multi_agent = true
@@ -47,14 +47,14 @@ Codex has native skill discovery — it scans `~/.agents/skills/` at startup, pa
 ~/.agents/skills/arsyn/ → ~/.codex/arsyn/skills/
 ```
 
-The `using-arsyn` skill is discovered automatically and enforces skill usage discipline — no additional configuration needed.
+The `bootstrapping` skill is discovered automatically and enforces skill usage discipline — no additional configuration needed.
 
 ## Usage
 
 Skills are discovered automatically. Codex activates them when:
-- You mention a skill by name (e.g., "use brainstorming")
+- You mention a skill by name (e.g., "use ideating")
 - The task matches a skill's description
-- The `using-arsyn` skill directs Codex to use one
+- The `bootstrapping` skill directs Codex to use one
 
 ### Personal Skills
 

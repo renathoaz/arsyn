@@ -15,7 +15,7 @@ if [ -d "$legacy_skills_dir" ]; then
 fi
 
 # Read using-arsyn content
-using_arsyn_content=$(cat "${PLUGIN_ROOT}/skills/using-arsyn/SKILL.md" 2>&1 || echo "Error reading using-arsyn skill")
+using_arsyn_content=$(cat "${PLUGIN_ROOT}/skills/bootstrapping/SKILL.md" 2>&1 || echo "Error reading bootstrapping skill")
 
 # Escape string for JSON embedding using bash parameter substitution.
 # Each ${s//old/new} is a single C-level pass - orders of magnitude
@@ -32,7 +32,7 @@ escape_for_json() {
 
 using_arsyn_escaped=$(escape_for_json "$using_arsyn_content")
 warning_escaped=$(escape_for_json "$warning_message")
-session_context="<EXTREMELY_IMPORTANT>\nYou have arsyn.\n\n**Below is the full content of your 'arsyn:using-arsyn' skill - your introduction to using skills. For all other skills, use the 'Skill' tool:**\n\n${using_arsyn_escaped}\n\n${warning_escaped}\n</EXTREMELY_IMPORTANT>"
+session_context="<EXTREMELY_IMPORTANT>\nYou have arsyn.\n\n**Below is the full content of your 'arsyn:bootstrapping' skill - your introduction to using skills. For all other skills, use the 'Skill' tool:**\n\n---\n\n${using_arsyn_escaped}\n\n${warning_escaped}\n</EXTREMELY_IMPORTANT>"
 
 # Output context injection as JSON.
 # Cursor hooks expect additional_context.

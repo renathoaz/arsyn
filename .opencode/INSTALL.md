@@ -41,7 +41,7 @@ Use OpenCode's native `skill` tool:
 
 ```
 use skill tool to list skills
-use skill tool to load arsyn/brainstorming
+use skill tool to load arsyn/ideating
 ```
 
 ## Updating

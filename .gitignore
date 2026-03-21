@@ -1,7 +1,25 @@
+# Security
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Arsyn internals
 .worktrees/
 .private-journal/
 .claude/
-.DS_Store
-node_modules/
 inspo
 triage/

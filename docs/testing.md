@@ -1,6 +1,6 @@
 # Testing Arsyn Skills
 
-This document describes how to test Arsyn skills, particularly the integration tests for complex skills like `subagent-driven-development`.
+This document describes how to test Arsyn skills, particularly the integration tests for complex skills like `orchestrating`.
 
 ## Overview
 
@@ -12,7 +12,7 @@ Testing skills that involve subagents, workflows, and complex interactions requi
 tests/
 ├── claude-code/
 │   ├── test-helpers.sh                    # Shared test utilities
-│   ├── test-subagent-driven-development-integration.sh
+│   ├── test-orchestrating-integration.sh
 │   ├── analyze-token-usage.py             # Token analysis tool
 │   └── run-skill-tests.sh                 # Test runner (if exists)
 ```
@@ -24,9 +24,9 @@ tests/
 Integration tests execute real Claude Code sessions with actual skills:
 
 ```bash
-# Run the subagent-driven-development integration test
+# Run the orchestrating integration test
 cd tests/claude-code
-./test-subagent-driven-development-integration.sh
+./test-orchestrating-integration.sh
 ```
 
 **Note:** Integration tests can take 10-30 minutes as they execute real implementation plans with multiple subagents.
@@ -35,13 +35,13 @@ cd tests/claude-code
 
 - Must run from the **arsyn plugin directory** (not from temp directories)
 - Claude Code must be installed and available as `claude` command
-- Local dev marketplace must be enabled: `"arsyn@arsyn-dev": true` in `~/.claude/settings.json`
+- Local dev marketplace must be enabled: `"arsyn@renathoaz": true` in `~/.claude/settings.json`
 
-## Integration Test: subagent-driven-development
+## Integration Test: orchestrating
 
 ### What It Tests
 
-The integration test verifies the `subagent-driven-development` skill correctly:
+The integration test verifies the `orchestrating` skill correctly:
 
 1. **Plan Loading**: Reads the plan once at the beginning
 2. **Full Task Text**: Provides complete task descriptions to subagents (doesn't make them read files)
@@ -67,7 +67,7 @@ The integration test verifies the `subagent-driven-development` skill correctly:
 
 ```
 ========================================
- Integration Test: subagent-driven-development
+ Integration Test: orchestrating
 ========================================
 
 Test project: /tmp/tmp.xyz123
@@ -75,7 +75,7 @@ Test project: /tmp/tmp.xyz123
 === Verification Tests ===
 
 Test 1: Skill tool invoked...
-  [PASS] subagent-driven-development skill was invoked
+  [PASS] orchestrating skill was invoked
 
 Test 2: Subagents dispatched...
   [PASS] 7 subagents dispatched
@@ -149,8 +149,8 @@ python3 tests/claude-code/analyze-token-usage.py ~/.claude/projects/<project-dir
 Session transcripts are stored in `~/.claude/projects/` with the working directory path encoded:
 
 ```bash
-# Example for /Users/jesse/Documents/GitHub/arsyn/arsyn
-SESSION_DIR="$HOME/.claude/projects/-Users-jesse-Documents-GitHub-arsyn-arsyn"
+# Example for /home/user/projects/arsyn
+SESSION_DIR="$HOME/.claude/projects/-home-user-projects-arsyn"
 
 # Find recent sessions
 ls -lt "$SESSION_DIR"/*.jsonl | head -5
@@ -183,7 +183,7 @@ ls -lt "$SESSION_DIR"/*.jsonl | head -5
 
 **Solutions**:
 1. Ensure you're running FROM the arsyn directory: `cd /path/to/arsyn && tests/...`
-2. Check `~/.claude/settings.json` has `"arsyn@arsyn-dev": true` in `enabledPlugins`
+2. Check `~/.claude/settings.json` has `"arsyn@renathoaz": true` in `enabledPlugins`
 3. Verify skill exists in `skills/` directory
 
 ### Permission Errors

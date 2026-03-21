@@ -46,7 +46,7 @@ use skill tool to list skills
 ### Loading a Skill
 
 ```
-use skill tool to load arsyn/brainstorming
+use skill tool to load arsyn/ideating
 ```
 
 ### Personal Skills

@@ -54,8 +54,8 @@ export const ArsynPlugin = async ({ client, directory }) => {
 
   // Helper to generate bootstrap content
   const getBootstrapContent = () => {
-    // Try to load using-arsyn skill
-    const skillPath = path.join(arsynSkillsDir, 'using-arsyn', 'SKILL.md');
+    // Try to load bootstrapping skill
+    const skillPath = path.join(arsynSkillsDir, 'bootstrapping', 'SKILL.md');
     if (!fs.existsSync(skillPath)) return null;
 
     const fullContent = fs.readFileSync(skillPath, 'utf8');
@@ -75,7 +75,7 @@ Use OpenCode's native \`skill\` tool to list and load skills.`;
     return `<EXTREMELY_IMPORTANT>
 You have arsyn.
 
-**IMPORTANT: The using-arsyn skill content is included below. It is ALREADY LOADED - you are currently following it. Do NOT use the skill tool to load "using-arsyn" again - that would be redundant.**
+**IMPORTANT: The bootstrapping skill content is included below. It is ALREADY LOADED - you are currently following it. Do NOT use the skill tool to load "bootstrapping" again - that would be redundant.**
 
 ${content}
 
