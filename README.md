@@ -201,6 +201,8 @@ Behavioral guardrails enforced during every implementation task.
 
 **Reference:** `references/confidence-scale.md` for the HIGH/MEDIUM/LOW tagging system.
 
+**Research basis:** Inspired by [Schoen et al. (2025)](https://arxiv.org/abs/2509.15541) — *"Stress Testing Deliberative Alignment for Anti-Scheming Training"*. The paper showed that making models explicitly reason about safety rules before acting reduces covert misaligned behavior from ~13% to ~0.4%. Guarding applies this principle to coding: force explicit reasoning about integrity rules before presenting any implementation result.
+
 ---
 
 ### auditing
@@ -210,6 +212,8 @@ Post-implementation integrity and quality audit.
 **How:** Checks 5 integrity criteria (coherence, fabrication, omissions, convention compliance, shortcuts) and 4 technical quality criteria (defects, security, efficiency, clarity). Produces structured JSON report with per-criterion PASS/FAIL and overall verdict: `APPROVED` / `APPROVED_WITH_CAVEATS` / `REJECTED`.
 
 **When:** After implementation is complete. Triggered via `/review` command or when asked to audit, verify, or check completed work.
+
+**Research basis:** Complements guarding by auditing the same failure patterns identified in [Schoen et al. (2025)](https://arxiv.org/abs/2509.15541) — fabrication, omission, and reasoning-action divergence — after implementation rather than during.
 
 ---
 
@@ -322,6 +326,10 @@ Built on lessons from [Thariq's "How We Use Skills"](https://x.com/trq212/status
 - **Don't railroad** — Provide information and flexibility. Match specificity to task fragility.
 - **Evidence over claims** — Verify before declaring success.
 - **Integrity first** — No shortcuts, no fabrication, full transparency.
+
+## References
+
+- Schoen, B., Nitishinskaya, E., Balesni, M., et al. (2025). *Stress Testing Deliberative Alignment for Anti-Scheming Training*. arXiv:2509.15541. [https://arxiv.org/abs/2509.15541](https://arxiv.org/abs/2509.15541)
 
 ## License
 
