@@ -1,6 +1,6 @@
 ---
 name: orchestrating
-description: "Distributes implementation plan tasks across fresh subagents with two-stage review between each. Use when executing plans that benefit from isolated agent contexts and structured quality gates."
+description: "Parallel task execution via subagents."
 ---
 
 # Orchestrating

@@ -1,6 +1,6 @@
 ---
 name: ideating
-description: "Explores intent, requirements, and design alternatives through structured inquiry before implementation begins. Use before any creative work — features, components, architecture, or behavioral changes. Mandatory gateway to planning."
+description: "Structured requirement discovery before implementation."
 ---
 
 # Ideating

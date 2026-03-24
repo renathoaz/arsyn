@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: "Enforces red-green-refactor discipline where every implementation starts with a failing test. Use when implementing any feature or bugfix, before writing production code."
+description: "Red-green-refactor test-driven development."
 ---
 
 # Test-Driven Development

@@ -1,6 +1,6 @@
 ---
 name: handling-review
-description: "Processes code review feedback with technical rigor instead of performative agreement. Use when receiving code review feedback — requires verification before implementing suggestions."
+description: "Process code review feedback with rigor."
 ---
 
 # Handling Review

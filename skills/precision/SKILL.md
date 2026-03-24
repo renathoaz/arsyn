@@ -1,6 +1,6 @@
 ---
 name: precision
-description: "Elevates output accuracy by activating deliberate verification protocols. Use when maximum correctness matters — production deployments, data migrations, security changes, or any task where errors are costly."
+description: "Deliberate verification for high-stakes tasks."
 ---
 
 # Calibrating for Precision

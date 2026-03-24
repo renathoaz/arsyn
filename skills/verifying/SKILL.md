@@ -1,6 +1,6 @@
 ---
 name: verifying
-description: "Enforces evidence-based completion claims by running verification commands before declaring success. Use when about to claim work is done, before committing, or before creating PRs — requires fresh proof that tests pass, builds succeed, and requirements are met."
+description: "Verify work before claiming done."
 ---
 
 # Verifying Before Declaring Done

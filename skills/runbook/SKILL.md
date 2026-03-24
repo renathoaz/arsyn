@@ -1,6 +1,6 @@
 ---
 name: runbook
-description: "Guides structured incident investigation from symptoms to root cause with evidence collection. Use when investigating production incidents, service outages, alert responses, or error patterns."
+description: "Structured incident investigation."
 ---
 
 # Runbook

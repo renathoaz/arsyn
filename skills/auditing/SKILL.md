@@ -1,6 +1,6 @@
 ---
 name: auditing
-description: "Post-implementation integrity and quality audit. Use when asked to '/review', 'review', 'audit code', 'verify implementation', or 'check what was done'."
+description: "Post-implementation integrity and quality audit."
 ---
 
 # Integrity Review

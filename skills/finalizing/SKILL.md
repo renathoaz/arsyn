@@ -1,6 +1,6 @@
 ---
 name: finalizing
-description: "Guides completion of development work by presenting structured options for merge, PR, or cleanup. Use when implementation is complete, all tests pass, and you need to integrate the work."
+description: "Complete work with merge, PR, or cleanup options."
 ---
 
 # Finalizing

@@ -1,6 +1,6 @@
 ---
 name: parallelizing
-description: "Dispatches independent tasks to concurrent subagents for parallel execution. Use when facing 2+ independent tasks that can run concurrently — batch file processing, multi-service updates, independent test suites, or parallel research queries."
+description: "Run independent tasks concurrently via subagents."
 ---
 
 # Parallelizing

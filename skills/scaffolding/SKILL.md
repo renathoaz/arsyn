@@ -1,6 +1,6 @@
 ---
 name: scaffolding
-description: "Generates project scaffolds, module boilerplate, and component templates matched to existing codebase conventions. Use when creating new projects, services, modules, or components."
+description: "Generate project scaffolds and boilerplate."
 ---
 
 # Scaffolding

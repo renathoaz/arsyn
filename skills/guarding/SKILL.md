@@ -1,6 +1,6 @@
 ---
 name: guarding
-description: "Integrity guardrails against shortcuts, fabrication, and omission during implementation. Use ALWAYS when implementing, building, fixing, coding, developing, creating, refactoring, debugging, or any code modification task."
+description: "Integrity guardrails during code implementation."
 ---
 
 # Integrity Guard

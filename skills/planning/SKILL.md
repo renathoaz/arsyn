@@ -1,6 +1,6 @@
 ---
 name: planning
-description: "Decomposes approved designs into granular, executable task sequences with exact file paths, complete code, and verification steps. Use when you have a spec or requirements for a multi-step task and need a detailed implementation plan."
+description: "Decompose specs into executable task sequences."
 ---
 
 # Planning

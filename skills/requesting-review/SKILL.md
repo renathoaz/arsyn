@@ -1,6 +1,6 @@
 ---
 name: requesting-review
-description: "Dispatches a code review subagent to audit completed work against requirements and coding standards. Use when completing tasks, implementing features, or before merging."
+description: "Dispatch code review subagent on completed work."
 ---
 
 # Requesting Review

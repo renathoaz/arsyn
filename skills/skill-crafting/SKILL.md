@@ -1,6 +1,6 @@
 ---
 name: skill-crafting
-description: "Creates, tests, and refines agent skills using evaluation-driven development. Use when creating new skills, editing existing skills, or verifying skills work before deployment."
+description: "Create and refine agent skills."
 ---
 
 # Skill Crafting

@@ -1,6 +1,6 @@
 ---
 name: isolating
-description: "Creates isolated git worktrees for feature development, protecting the main workspace from in-progress changes. Use when starting feature work that needs isolation or before executing implementation plans."
+description: "Create isolated git worktrees for feature work."
 ---
 
 # Isolating

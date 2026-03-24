@@ -1,6 +1,6 @@
 ---
 name: debugging
-description: "Structured root-cause investigation that eliminates guesswork. Use when encountering any bug, test failure, or unexpected behavior — before proposing fixes."
+description: "Structured root-cause investigation for bugs and failures."
 ---
 
 # Debugging

@@ -1,6 +1,6 @@
 ---
 name: executing
-description: "Runs through an implementation plan task-by-task in the current session with checkpoint reviews. Use when you have a written plan and choose inline execution over orchestrated parallel development."
+description: "Execute implementation plan task-by-task inline."
 ---
 
 # Executing
